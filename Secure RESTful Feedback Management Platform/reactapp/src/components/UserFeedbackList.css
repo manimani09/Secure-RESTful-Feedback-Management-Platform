@@ -1,0 +1,64 @@
+.feedback-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    }
+
+    .feedback-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 350px;
+}
+.feedback-form h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    }
+
+    .form-group {
+    margin-bottom: 12px;
+    }
+
+    .form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+    width: 100%;
+    padding: 6px 8px;
+    font-size: 0.9rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+    border-color: #2e7d32;
+     box-shadow: 0 0 4px rgba(46, 125, 50, 0.4);
+}
+textarea {
+    resize: none;
+    height: 60px;
+    }
+
+    .submit-btn {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    }
+
+    .submit-btn:hover {
+    background-color: #388e3c;
+    }

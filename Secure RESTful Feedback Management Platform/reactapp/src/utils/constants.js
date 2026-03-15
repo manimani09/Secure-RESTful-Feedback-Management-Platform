@@ -1,0 +1,9 @@
+export const FEEDBACK_STATUS = {
+
+  PENDING: 'PENDING',
+
+  APPROVED: 'APPROVED',
+
+  REJECTED: 'REJECTED',
+
+};
